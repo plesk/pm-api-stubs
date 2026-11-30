@@ -18,12 +18,30 @@ abstract class pm_Hook_WebServer implements pm_Hook_Interface
     public function getDomainApacheConfig(pm_Domain $domain) { }
 
     /**
+     * Retrieve string which will be inserted into <VirtualHost></VirtualHost> directive in vhost config of the https section
+     *
+     * @param pm_Domain $domain
+     * @return string
+     * @since 18.0.82
+     */
+    public function getSslDomainApacheConfig(pm_Domain $domain) { }
+
+    /**
      * Retrieve string which will be inserted into server {...} directive in vhost config
      *
      * @param pm_Domain $domain
      * @return string
      */
     public function getDomainNginxConfig(pm_Domain $domain) { }
+
+    /**
+     * Retrieve string which will be inserted into server {...} directive in vhost config of the https section
+     *
+     * @param pm_Domain $domain
+     * @return string
+     * @since 18.0.82
+     */
+    public function getSslDomainNginxConfig(pm_Domain $domain) { }
 
     /**
      * Retrieve string which will be inserted into server {...} directive in vhost config
@@ -33,6 +51,16 @@ abstract class pm_Hook_WebServer implements pm_Hook_Interface
      * @return string
      */
     public function getDomainNginxProxyConfig(pm_Domain $domain) { }
+
+    /**
+     * Retrieve string which will be inserted into server {...} directive in vhost config of the https section
+     * in case nginx is working in proxy mode
+     *
+     * @param pm_Domain $domain
+     * @return string
+     * @since 18.0.82
+     */
+    public function getSslDomainNginxProxyConfig(pm_Domain $domain) { }
 
     /**
      * Retrieve xml as string which will be inserted to Plesk IIS configurator
@@ -79,6 +107,16 @@ abstract class pm_Hook_WebServer implements pm_Hook_Interface
      * @since 18.0.26
      */
     public function getForwardingDomainNginxConfig(pm_Domain $domain) { }
+
+    /**
+     * Retrieve string which will be inserted into server {...} directive in vhost config of the forwarding domain
+     * of the https section
+     *
+     * @param pm_Domain $domain
+     * @return string
+     * @since 18.0.82
+     */
+    public function getSslForwardingDomainNginxConfig(pm_Domain $domain) { }
 
     /**
      * Retrieve xml as string which will be inserted to Plesk IIS configurator for the forwarding domain

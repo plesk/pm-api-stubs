@@ -67,6 +67,17 @@ abstract class pm_Promo_AdminHome implements pm_Hook_Interface
     public function getIconUrl() { }
 
     /**
+     * Retrieve position of the promo block among the other promo blocks, the lower value goes first
+     *
+     * The built-in promo blocks have order 0 and go before the blocks of extensions with the same order,
+     * so a negative value places the block before them.
+     *
+     * @return int
+     * @since 18.0.82
+     */
+    public function getOrder() { }
+
+    /**
      * Retrieve text for Hide link
      *
      * @return string

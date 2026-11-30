@@ -5,6 +5,8 @@
  *
  * @package Plesk_Modules
  * @since 17.0
+ *
+ * @deprecated This functionality has been removed.
  */
 abstract class pm_Hook_Applications implements pm_Hook_Interface
 {

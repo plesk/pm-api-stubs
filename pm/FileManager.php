@@ -44,7 +44,7 @@ class pm_FileManager
     public function fileAppendContents($filename, $data) { }
 
     /**
-     * Writes a string data to a file
+     * Writes a string data to a file. If the destination file already exists, it will be removed and created again
      *
      * @param string $filename
      * @param string $data

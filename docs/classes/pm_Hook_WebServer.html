@@ -212,6 +212,36 @@ in case nginx is working in proxy mode</dd>
 <dd>Retrieve string which will be inserted into server {...} directive in vhost config of the forwarding domain</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/pm-Hook-WebServer.html#method_getSslDomainApacheConfig">getSslDomainApacheConfig()</a>
+    <span>
+                        &nbsp;: string    </span>
+</dt>
+<dd>Retrieve string which will be inserted into &lt;VirtualHost&gt;&lt;/VirtualHost&gt; directive in vhost config of the https section</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/pm-Hook-WebServer.html#method_getSslDomainNginxConfig">getSslDomainNginxConfig()</a>
+    <span>
+                        &nbsp;: string    </span>
+</dt>
+<dd>Retrieve string which will be inserted into server {...} directive in vhost config of the https section</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/pm-Hook-WebServer.html#method_getSslDomainNginxProxyConfig">getSslDomainNginxProxyConfig()</a>
+    <span>
+                        &nbsp;: string    </span>
+</dt>
+<dd>Retrieve string which will be inserted into server {...} directive in vhost config of the https section
+in case nginx is working in proxy mode</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/pm-Hook-WebServer.html#method_getSslForwardingDomainNginxConfig">getSslForwardingDomainNginxConfig()</a>
+    <span>
+                        &nbsp;: string    </span>
+</dt>
+<dd>Retrieve string which will be inserted into server {...} directive in vhost config of the forwarding domain
+of the https section</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a href="classes/pm-Hook-WebServer.html#method_getWebmailApacheConfig">getWebmailApacheConfig()</a>
     <span>
                         &nbsp;: string    </span>
@@ -301,7 +331,7 @@ in case nginx is working in proxy mode</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">43</span>
+    <span class="phpdocumentor-element-found-in__line">71</span>
 
     </aside>
 
@@ -344,7 +374,7 @@ in case nginx is working in proxy mode</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">26</span>
+    <span class="phpdocumentor-element-found-in__line">35</span>
 
     </aside>
 
@@ -387,7 +417,7 @@ in case nginx is working in proxy mode</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">35</span>
+    <span class="phpdocumentor-element-found-in__line">53</span>
 
     </aside>
 
@@ -431,7 +461,7 @@ in case nginx is working in proxy mode</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">72</span>
+    <span class="phpdocumentor-element-found-in__line">100</span>
 
     </aside>
 
@@ -488,7 +518,7 @@ in case nginx is working in proxy mode</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">90</span>
+    <span class="phpdocumentor-element-found-in__line">128</span>
 
     </aside>
 
@@ -545,7 +575,7 @@ in case nginx is working in proxy mode</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">81</span>
+    <span class="phpdocumentor-element-found-in__line">109</span>
 
     </aside>
 
@@ -595,6 +625,236 @@ in case nginx is working in proxy mode</p>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_getSslDomainApacheConfig">
+        getSslDomainApacheConfig()
+        <a href="classes/pm-Hook-WebServer.html#method_getSslDomainApacheConfig" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">27</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Retrieve string which will be inserted into &lt;VirtualHost&gt;&lt;/VirtualHost&gt; directive in vhost config of the https section</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                <span class="phpdocumentor-signature__name">getSslDomainApacheConfig</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$domain</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$domain</span>
+                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">since</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                            <span class="phpdocumentor-tag-link">18.0.82</span>
+                                                                                
+                                             
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+        
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_getSslDomainNginxConfig">
+        getSslDomainNginxConfig()
+        <a href="classes/pm-Hook-WebServer.html#method_getSslDomainNginxConfig" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">44</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Retrieve string which will be inserted into server {...} directive in vhost config of the https section</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                <span class="phpdocumentor-signature__name">getSslDomainNginxConfig</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$domain</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$domain</span>
+                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">since</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                            <span class="phpdocumentor-tag-link">18.0.82</span>
+                                                                                
+                                             
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+        
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_getSslDomainNginxProxyConfig">
+        getSslDomainNginxProxyConfig()
+        <a href="classes/pm-Hook-WebServer.html#method_getSslDomainNginxProxyConfig" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">63</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Retrieve string which will be inserted into server {...} directive in vhost config of the https section
+in case nginx is working in proxy mode</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                <span class="phpdocumentor-signature__name">getSslDomainNginxProxyConfig</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$domain</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$domain</span>
+                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">since</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                            <span class="phpdocumentor-tag-link">18.0.82</span>
+                                                                                
+                                             
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+        
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_getSslForwardingDomainNginxConfig">
+        getSslForwardingDomainNginxConfig()
+        <a href="classes/pm-Hook-WebServer.html#method_getSslForwardingDomainNginxConfig" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">119</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Retrieve string which will be inserted into server {...} directive in vhost config of the forwarding domain
+of the https section</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                <span class="phpdocumentor-signature__name">getSslForwardingDomainNginxConfig</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$domain</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$domain</span>
+                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/pm-Domain.html"><abbr title="\pm_Domain">pm_Domain</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">since</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                            <span class="phpdocumentor-tag-link">18.0.82</span>
+                                                                                
+                                             
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+        
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_getWebmailApacheConfig">
         getWebmailApacheConfig()
         <a href="classes/pm-Hook-WebServer.html#method_getWebmailApacheConfig" class="headerlink"><i class="fas fa-link"></i></a>
@@ -602,7 +862,7 @@ in case nginx is working in proxy mode</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">53</span>
+    <span class="phpdocumentor-element-found-in__line">81</span>
 
     </aside>
 
@@ -668,7 +928,7 @@ in case nginx is working in proxy mode</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">63</span>
+    <span class="phpdocumentor-element-found-in__line">91</span>
 
     </aside>
 
@@ -734,7 +994,7 @@ in case nginx is working in proxy mode</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/WebServer.php"><a href="files/pm-hook-webserver.html"><abbr title="pm/Hook/WebServer.php">WebServer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">102</span>
+    <span class="phpdocumentor-element-found-in__line">140</span>
 
     </aside>
 

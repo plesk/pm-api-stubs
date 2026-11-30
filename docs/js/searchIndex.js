@@ -1278,7 +1278,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\pm_FileManager\u003A\u003AfilePutContents\u0028\u0029",
             "name": "filePutContents",
-            "summary": "Writes\u0020a\u0020string\u0020data\u0020to\u0020a\u0020file",
+            "summary": "Writes\u0020a\u0020string\u0020data\u0020to\u0020a\u0020file.\u0020If\u0020the\u0020destination\u0020file\u0020already\u0020exists,\u0020it\u0020will\u0020be\u0020removed\u0020and\u0020created\u0020again",
             "url": "classes/pm-FileManager.html#method_filePutContents"
         },                {
             "fqsen": "\\pm_FileManager\u003A\u003AfileGetContents\u0028\u0029",
@@ -2536,15 +2536,30 @@ Search.appendIndex(
             "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020\u003CVirtualHost\u003E\u003C\/VirtualHost\u003E\u0020directive\u0020in\u0020vhost\u0020config",
             "url": "classes/pm-Hook-WebServer.html#method_getDomainApacheConfig"
         },                {
+            "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetSslDomainApacheConfig\u0028\u0029",
+            "name": "getSslDomainApacheConfig",
+            "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020\u003CVirtualHost\u003E\u003C\/VirtualHost\u003E\u0020directive\u0020in\u0020vhost\u0020config\u0020of\u0020the\u0020https\u0020section",
+            "url": "classes/pm-Hook-WebServer.html#method_getSslDomainApacheConfig"
+        },                {
             "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetDomainNginxConfig\u0028\u0029",
             "name": "getDomainNginxConfig",
             "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020server\u0020\u007B...\u007D\u0020directive\u0020in\u0020vhost\u0020config",
             "url": "classes/pm-Hook-WebServer.html#method_getDomainNginxConfig"
         },                {
+            "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetSslDomainNginxConfig\u0028\u0029",
+            "name": "getSslDomainNginxConfig",
+            "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020server\u0020\u007B...\u007D\u0020directive\u0020in\u0020vhost\u0020config\u0020of\u0020the\u0020https\u0020section",
+            "url": "classes/pm-Hook-WebServer.html#method_getSslDomainNginxConfig"
+        },                {
             "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetDomainNginxProxyConfig\u0028\u0029",
             "name": "getDomainNginxProxyConfig",
             "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020server\u0020\u007B...\u007D\u0020directive\u0020in\u0020vhost\u0020config\nin\u0020case\u0020nginx\u0020is\u0020working\u0020in\u0020proxy\u0020mode",
             "url": "classes/pm-Hook-WebServer.html#method_getDomainNginxProxyConfig"
+        },                {
+            "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetSslDomainNginxProxyConfig\u0028\u0029",
+            "name": "getSslDomainNginxProxyConfig",
+            "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020server\u0020\u007B...\u007D\u0020directive\u0020in\u0020vhost\u0020config\u0020of\u0020the\u0020https\u0020section\nin\u0020case\u0020nginx\u0020is\u0020working\u0020in\u0020proxy\u0020mode",
+            "url": "classes/pm-Hook-WebServer.html#method_getSslDomainNginxProxyConfig"
         },                {
             "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetDomainIisConfig\u0028\u0029",
             "name": "getDomainIisConfig",
@@ -2570,6 +2585,11 @@ Search.appendIndex(
             "name": "getForwardingDomainNginxConfig",
             "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020server\u0020\u007B...\u007D\u0020directive\u0020in\u0020vhost\u0020config\u0020of\u0020the\u0020forwarding\u0020domain",
             "url": "classes/pm-Hook-WebServer.html#method_getForwardingDomainNginxConfig"
+        },                {
+            "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetSslForwardingDomainNginxConfig\u0028\u0029",
+            "name": "getSslForwardingDomainNginxConfig",
+            "summary": "Retrieve\u0020string\u0020which\u0020will\u0020be\u0020inserted\u0020into\u0020server\u0020\u007B...\u007D\u0020directive\u0020in\u0020vhost\u0020config\u0020of\u0020the\u0020forwarding\u0020domain\nof\u0020the\u0020https\u0020section",
+            "url": "classes/pm-Hook-WebServer.html#method_getSslForwardingDomainNginxConfig"
         },                {
             "fqsen": "\\pm_Hook_WebServer\u003A\u003AgetForwardingDomainIisConfig\u0028\u0029",
             "name": "getForwardingDomainIisConfig",
@@ -3500,6 +3520,11 @@ Search.appendIndex(
             "name": "getIconUrl",
             "summary": "Retrieve\u0020icon\u0020URL\u0020\u0028for\u002032x32\u0020icon\u0029",
             "url": "classes/pm-Promo-AdminHome.html#method_getIconUrl"
+        },                {
+            "fqsen": "\\pm_Promo_AdminHome\u003A\u003AgetOrder\u0028\u0029",
+            "name": "getOrder",
+            "summary": "Retrieve\u0020position\u0020of\u0020the\u0020promo\u0020block\u0020among\u0020the\u0020other\u0020promo\u0020blocks,\u0020the\u0020lower\u0020value\u0020goes\u0020first",
+            "url": "classes/pm-Promo-AdminHome.html#method_getOrder"
         },                {
             "fqsen": "\\pm_Promo_AdminHome\u003A\u003AgetHideText\u0028\u0029",
             "name": "getHideText",
@@ -4840,6 +4865,26 @@ Search.appendIndex(
             "name": "process",
             "summary": "",
             "url": "classes/Plesk-SDK-Middleware-Auth-Basic.html#method_process"
+        },                {
+            "fqsen": "\\Plesk\\SDK\\Middleware\\Auth\\WebProsAccount",
+            "name": "WebProsAccount",
+            "summary": "Initializes\u0020Plesk\u0020session\u0020from\u0020a\u0020WebPros\u0020Account\u0020access\u0020token\u0020passed\u0020as\u0020a\u0020bearer\u0020token\nin\u0020the\u0020\u0022Authorization\u0022\u0020header.\u0020The\u0020token\u0020is\u0020accepted\u0020only\u0020if\u0020it\u0020carries\u0020every\u0020required\u0020scope\nand\u0020its\u0020subject\u0020is\u0020linked\u0020to\u0020a\u0020Plesk\u0020account.",
+            "url": "classes/Plesk-SDK-Middleware-Auth-WebProsAccount.html"
+        },                {
+            "fqsen": "\\Plesk\\SDK\\Middleware\\Auth\\WebProsAccount\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Plesk-SDK-Middleware-Auth-WebProsAccount.html#method___construct"
+        },                {
+            "fqsen": "\\Plesk\\SDK\\Middleware\\Auth\\WebProsAccount\u003A\u003Aprocess\u0028\u0029",
+            "name": "process",
+            "summary": "",
+            "url": "classes/Plesk-SDK-Middleware-Auth-WebProsAccount.html#method_process"
+        },                {
+            "fqsen": "\\Plesk\\SDK\\Middleware\\Auth\\WebProsAccount\u003A\u003AAUTH_SCHEME",
+            "name": "AUTH_SCHEME",
+            "summary": "",
+            "url": "classes/Plesk-SDK-Middleware-Auth-WebProsAccount.html#constant_AUTH_SCHEME"
         },                {
             "fqsen": "\\Plesk\\SDK\\Middleware\\ErrorHandler",
             "name": "ErrorHandler",

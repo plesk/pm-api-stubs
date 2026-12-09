@@ -9,6 +9,15 @@
 abstract class pm_Notifications_EmailNotification
 {
 
+    /** @since 18.0.83 */
+    public const RECIPIENT_ADMIN = 'admin';
+
+    /** @since 18.0.83 */
+    public const RECIPIENT_RESELLER = 'reseller';
+
+    /** @since 18.0.83 */
+    public const RECIPIENT_CUSTOMER = 'customer';
+
     /**
      * Retrieve title of notification, which will be shown at settings page
      *
@@ -50,5 +59,13 @@ abstract class pm_Notifications_EmailNotification
      * @return bool
      */
     public function sendToCustomer() { }
+
+    /**
+     * Retrieve recipients to which notification can be possibly sent
+     *
+     * @return string[]
+     * @since 18.0.83
+     */
+    public function getAllowedRecipients(): array { }
 
 }

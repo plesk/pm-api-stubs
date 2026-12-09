@@ -17,8 +17,10 @@ class WebProsAccount implements \Psr\Http\Server\MiddlewareInterface
     /**
      * @param string|null $requiredScopes Space separated list of scopes the token must carry, all of them.
      *                                    Defaults to the webProsAccount.mcp.scope configuration option.
+     * @param ResponseFactoryInterface|null $factory Creates the impersonation error responses. Defaults to Slim.
+     *                                               @since 18.0.83
      */
-    public function __construct(?string $requiredScopes = null, ?int $loginDelay = null, $connector = null) { }
+    public function __construct(?string $requiredScopes = null, ?int $loginDelay = null, $connector = null, ?\Psr\Http\Message\ResponseFactoryInterface $factory = null) { }
 
     public function process(\Psr\Http\Message\ServerRequestInterface $request, \Psr\Http\Server\RequestHandlerInterface $handler): \Psr\Http\Message\ResponseInterface { }
 

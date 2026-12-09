@@ -20,6 +20,24 @@ abstract class pm_Hook_Notifications implements pm_Hook_Interface
      * ]
      * ```
      *
+     * An email notification can also be an array:
+     *
+     * ```php
+     * [
+     *     'unique_email_notification_id' => [
+     *         'title' => 'Title',
+     *         'subject' => 'Subject',
+     *         'message' => 'Message',
+     *         'notifyAdmin' => true,
+     *         'notifyResellers' => false,
+     *         'notifyClients' => false,
+     *         'notifyCustomEmail' => false,
+     *         'customEmail' => '',
+     *         'allowedRecipients' => ['admin', 'reseller'],
+     *     ],
+     * ]
+     * ```
+     *
      * @return array of \pm_Notifications_EmailNotification or \pm_Notifications_PanelNotification
      */
     abstract public function getNotifications();

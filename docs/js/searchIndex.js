@@ -271,6 +271,11 @@ Search.appendIndex(
             "summary": "Check\u0020if\u0020user\u0020has\u0020core\u0020permission",
             "url": "classes/pm-Client.html#method_hasCorePermission"
         },                {
+            "fqsen": "\\pm_Client\u003A\u003AhasRestApiAccess\u0028\u0029",
+            "name": "hasRestApiAccess",
+            "summary": "Check\u0020if\u0020user\u0020may\u0020use\u0020the\u0020REST\u0020API.",
+            "url": "classes/pm-Client.html#method_hasRestApiAccess"
+        },                {
             "fqsen": "\\pm_Client\u003A\u003AhasAccessToPlan\u0028\u0029",
             "name": "hasAccessToPlan",
             "summary": "Check\u0020if\u0020client\u0020can\u0020access\u0020to\u0020plan\u0020with\u0020provided\u0020identity",
@@ -3021,6 +3026,26 @@ Search.appendIndex(
             "summary": "Check\u0020that\u0020notification\u0020will\u0020send\u0020to\u0020customer\u0020by\u0020default",
             "url": "classes/pm-Notifications-EmailNotification.html#method_sendToCustomer"
         },                {
+            "fqsen": "\\pm_Notifications_EmailNotification\u003A\u003AgetAllowedRecipients\u0028\u0029",
+            "name": "getAllowedRecipients",
+            "summary": "Retrieve\u0020recipients\u0020to\u0020which\u0020notification\u0020can\u0020be\u0020possibly\u0020sent",
+            "url": "classes/pm-Notifications-EmailNotification.html#method_getAllowedRecipients"
+        },                {
+            "fqsen": "\\pm_Notifications_EmailNotification\u003A\u003ARECIPIENT_ADMIN",
+            "name": "RECIPIENT_ADMIN",
+            "summary": "",
+            "url": "classes/pm-Notifications-EmailNotification.html#constant_RECIPIENT_ADMIN"
+        },                {
+            "fqsen": "\\pm_Notifications_EmailNotification\u003A\u003ARECIPIENT_RESELLER",
+            "name": "RECIPIENT_RESELLER",
+            "summary": "",
+            "url": "classes/pm-Notifications-EmailNotification.html#constant_RECIPIENT_RESELLER"
+        },                {
+            "fqsen": "\\pm_Notifications_EmailNotification\u003A\u003ARECIPIENT_CUSTOMER",
+            "name": "RECIPIENT_CUSTOMER",
+            "summary": "",
+            "url": "classes/pm-Notifications-EmailNotification.html#constant_RECIPIENT_CUSTOMER"
+        },                {
             "fqsen": "\\pm_Notifications_PanelNotification",
             "name": "pm_Notifications_PanelNotification",
             "summary": "Panel\u0020notification\u0020class",
@@ -3541,6 +3566,11 @@ Search.appendIndex(
             "summary": "Retrieve\u0020text\u0020for\u0020promo\u0020button",
             "url": "classes/pm-Promo-AdminHome.html#method_getButtonText"
         },                {
+            "fqsen": "\\pm_Promo_AdminHome\u003A\u003AgetButtonId\u0028\u0029",
+            "name": "getButtonId",
+            "summary": "Retrieve\u0020a\u0020stable\u0020identifier\u0020for\u0020the\u0020Home\u0020promo\u0020button,\u0020collected\u0020by\u0020user\u0020activity\u0020tracking.",
+            "url": "classes/pm-Promo-AdminHome.html#method_getButtonId"
+        },                {
             "fqsen": "\\pm_Promo_AdminHome\u003A\u003A\u0024_moduleId",
             "name": "_moduleId",
             "summary": "Module\u0020identity",
@@ -3648,7 +3678,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetArguments\u0028\u0029",
             "name": "setArguments",
-            "summary": "Set\u0020arguments\u0020of\u0020command\u0020to\u0020be\u0020executed",
+            "summary": "Set\u0020arguments\u0020of\u0020command\u0020to\u0020be\u0020executed.\u0020For\u0020a\u0020non\u002Dmodule\u0020task,\u0020non\u002Dempty\u0020arguments\u0020are\u0020only\naccepted\u0020when\u0020type\u0020is\u0020self\u003A\u003ATYPE_PHP,\u0020or\u0020self\u003A\u003ATYPE_EXEC\u0020on\u0020Windows\u003B\u0020module\u0020tasks\u0020have\u0020always\nbeen\u0020free\u0020to\u0020set\u0020arguments\u0020regardless\u0020of\u0020type\u0020or\u0020platform,\u0020and\u0020keep\u0020that\u0020here.",
             "url": "classes/pm-Scheduler-Task.html#method_setArguments"
         },                {
             "fqsen": "\\pm_Scheduler_Task\u003A\u003AgetSchedule\u0028\u0029",
@@ -3670,6 +3700,111 @@ Search.appendIndex(
             "name": "isActive",
             "summary": "Return\u0020task\u0020status",
             "url": "classes/pm-Scheduler-Task.html#method_isActive"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetActive\u0028\u0029",
+            "name": "setActive",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#method_setActive"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AgetType\u0028\u0029",
+            "name": "getType",
+            "summary": "Return\u0020task\u0020type",
+            "url": "classes/pm-Scheduler-Task.html#method_getType"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetType\u0028\u0029",
+            "name": "setType",
+            "summary": "Set\u0020task\u0020type,\u0020one\u0020of\u0020self\u003A\u003ATYPE_\u002A.\u0020Switching\u0020away\u0020from\u0020self\u003A\u003ATYPE_PHP\u0020clears\u0020the\u0020PHP\u0020handler\nid,\u0020the\u0020same\u0020way\u0020\u007B\u0040see\u0020setEmailType\u0028\u0029\u007D\u0020clears\u0020the\u0020email\u0020address\u0020when\u0020switching\u0020to\u0020EMAIL_OWNER.",
+            "url": "classes/pm-Scheduler-Task.html#method_setType"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AgetPhpHandlerId\u0028\u0029",
+            "name": "getPhpHandlerId",
+            "summary": "Return\u0020PHP\u0020handler\u0020id,\u0020applicable\u0020only\u0020when\u0020type\u0020is\u0020\u0022php\u0022",
+            "url": "classes/pm-Scheduler-Task.html#method_getPhpHandlerId"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetPhpHandlerId\u0028\u0029",
+            "name": "setPhpHandlerId",
+            "summary": "Set\u0020PHP\u0020handler\u0020id.\u0020Call\u0020\u007B\u0040see\u0020setType\u0028\u0029\u007D\u0020with\u0020self\u003A\u003ATYPE_PHP\u0020first\u003A\u0020it\u0020is\u0020only\u0020accepted\nwhen\u0020the\u0020task\u0027s\u0020current\u0020type\u0020is\u0020\u0022php\u0022,\u0020and,\u0020unless\u0020blank,\u0020must\u0020be\u0020one\u0020of\u0020the\u0020server\u0027s\navailable,\u0020CLI\u002Drunnable\u0020PHP\u0020handlers\u0020\u0028the\u0020same\u0020list\u0020the\u0020Scheduler\u0020UI\u0027s\u0020PHP\u0020handler\u0020dropdown\noffers\u0029.",
+            "url": "classes/pm-Scheduler-Task.html#method_setPhpHandlerId"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AgetDescription\u0028\u0029",
+            "name": "getDescription",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#method_getDescription"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetDescription\u0028\u0029",
+            "name": "setDescription",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#method_setDescription"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AgetNotify\u0028\u0029",
+            "name": "getNotify",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#method_getNotify"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetNotify\u0028\u0029",
+            "name": "setNotify",
+            "summary": "Set\u0020notification\u0020mode,\u0020one\u0020of\u0020self\u003A\u003ANOTIFY_\u002A",
+            "url": "classes/pm-Scheduler-Task.html#method_setNotify"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AgetEmailType\u0028\u0029",
+            "name": "getEmailType",
+            "summary": "Return\u0020notification\u0020email\u0020address\u0020type",
+            "url": "classes/pm-Scheduler-Task.html#method_getEmailType"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetEmailType\u0028\u0029",
+            "name": "setEmailType",
+            "summary": "Set\u0020notification\u0020email\u0020address\u0020type,\u0020one\u0020of\u0020self\u003A\u003AEMAIL_\u002A.",
+            "url": "classes/pm-Scheduler-Task.html#method_setEmailType"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AgetEmail\u0028\u0029",
+            "name": "getEmail",
+            "summary": "Return\u0020notification\u0020email\u0020address,\u0020applicable\u0020only\u0020when\u0020email\u0020type\u0020is\u0020self\u003A\u003AEMAIL_CUSTOM",
+            "url": "classes/pm-Scheduler-Task.html#method_getEmail"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AsetEmail\u0028\u0029",
+            "name": "setEmail",
+            "summary": "Set\u0020notification\u0020email\u0020address.\u0020Call\u0020\u007B\u0040see\u0020setEmailType\u0028\u0029\u007D\u0020with\u0020self\u003A\u003AEMAIL_CUSTOM\u0020first\u003A\u0020a\nnon\u002Dblank\u0020value\u0020is\u0020only\u0020accepted\u0020when\u0020the\u0020task\u0027s\u0020current\u0020email\u0020type\u0020is\u0020EMAIL_CUSTOM.\u0020Accepts\na\u0020single\u0020address\u0020or\u0020several\u0020addresses\u0020separated\u0020by\u0020a\u0020comma.",
+            "url": "classes/pm-Scheduler-Task.html#method_setEmail"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003ATYPE_EXEC",
+            "name": "TYPE_EXEC",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_TYPE_EXEC"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003ATYPE_HTTP",
+            "name": "TYPE_HTTP",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_TYPE_HTTP"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003ATYPE_PHP",
+            "name": "TYPE_PHP",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_TYPE_PHP"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003ANOTIFY_IGNORE",
+            "name": "NOTIFY_IGNORE",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_NOTIFY_IGNORE"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003ANOTIFY_ERRORS",
+            "name": "NOTIFY_ERRORS",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_NOTIFY_ERRORS"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003ANOTIFY_ALWAYS",
+            "name": "NOTIFY_ALWAYS",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_NOTIFY_ALWAYS"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AEMAIL_OWNER",
+            "name": "EMAIL_OWNER",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_EMAIL_OWNER"
+        },                {
+            "fqsen": "\\pm_Scheduler_Task\u003A\u003AEMAIL_CUSTOM",
+            "name": "EMAIL_CUSTOM",
+            "summary": "",
+            "url": "classes/pm-Scheduler-Task.html#constant_EMAIL_CUSTOM"
         },                {
             "fqsen": "\\pm_Scheduler",
             "name": "pm_Scheduler",
@@ -3725,6 +3860,11 @@ Search.appendIndex(
             "name": "disableTask",
             "summary": "Disable\u0020task",
             "url": "classes/pm-Scheduler.html#method_disableTask"
+        },                {
+            "fqsen": "\\pm_Scheduler\u003A\u003ArunTask\u0028\u0029",
+            "name": "runTask",
+            "summary": "Run\u0020task\u0020immediately,\u0020regardless\u0020of\u0020its\u0020schedule\u0020and\u0020active\u0020state,\u0020and\u0020wait\u0020for\u0020it\u0020to\u0020finish",
+            "url": "classes/pm-Scheduler.html#method_runTask"
         },                {
             "fqsen": "\\pm_Scheduler\u003A\u003A\u0024EVERY_MIN",
             "name": "EVERY_MIN",
@@ -4790,6 +4930,11 @@ Search.appendIndex(
             "name": "SESSION_USER_LOGIN_ATTRIBUTE",
             "summary": "",
             "url": "classes/Plesk-SDK-Middleware-Access-Session.html#constant_SESSION_USER_LOGIN_ATTRIBUTE"
+        },                {
+            "fqsen": "\\Plesk\\SDK\\Middleware\\Access\\Session\u003A\u003AREAL_USER_LOGIN_ATTRIBUTE",
+            "name": "REAL_USER_LOGIN_ATTRIBUTE",
+            "summary": "",
+            "url": "classes/Plesk-SDK-Middleware-Access-Session.html#constant_REAL_USER_LOGIN_ATTRIBUTE"
         },                {
             "fqsen": "\\Plesk\\SDK\\Middleware\\Access\\Session\u003A\u003ARATE_LIMIT_REACHED",
             "name": "RATE_LIMIT_REACHED",

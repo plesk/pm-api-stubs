@@ -11,6 +11,11 @@ class Session implements \Psr\Http\Server\MiddlewareInterface
 
     public const SESSION_USER_LOGIN_ATTRIBUTE = 'api_session_user_login';
 
+    /**
+     * @since 18.0.83
+     */
+    public const REAL_USER_LOGIN_ATTRIBUTE = 'real_login';
+
     public const RATE_LIMIT_REACHED = 'rate_limit_reached';
 
     public function __construct(\Psr\Http\Message\ResponseFactoryInterface $factory) { }

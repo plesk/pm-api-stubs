@@ -194,7 +194,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="pm/Hook/Notifications.php"><a href="files/pm-hook-notifications.html"><abbr title="pm/Hook/Notifications.php">Notifications.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">25</span>
+    <span class="phpdocumentor-element-found-in__line">43</span>
 
     </aside>
 
@@ -208,6 +208,21 @@
     'unique_email_notification_id' =&gt; \pm_Notifications_EmailNotification,
     'unique_panel_notification_id' =&gt; \pm_Notifications_PanelNotification,
     ...
+]
+</code></pre>
+<p>An email notification can also be an array:</p>
+<pre class="prettyprint"><code class="language-php">[
+    'unique_email_notification_id' =&gt; [
+        'title' =&gt; 'Title',
+        'subject' =&gt; 'Subject',
+        'message' =&gt; 'Message',
+        'notifyAdmin' =&gt; true,
+        'notifyResellers' =&gt; false,
+        'notifyClients' =&gt; false,
+        'notifyCustomEmail' =&gt; false,
+        'customEmail' =&gt; '',
+        'allowedRecipients' =&gt; ['admin', 'reseller'],
+    ],
 ]
 </code></pre>
 </section>

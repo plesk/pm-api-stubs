@@ -98,4 +98,13 @@ abstract class pm_Promo_AdminHome implements pm_Hook_Interface
      */
     public function getButtonText() { }
 
+    /**
+     * Retrieve a stable identifier for the Home promo button, collected by user activity tracking.
+     * The default combines the module ID and the normalized promo class name.
+     *
+     * @return string
+     * @since 18.0.83
+     */
+    public function getButtonId() { }
+
 }

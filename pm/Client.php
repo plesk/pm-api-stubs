@@ -158,6 +158,20 @@ class pm_Client
     public function hasCorePermission($name, ?pm_Domain $domain = null) { }
 
     /**
+     * Check if user may use the REST API.
+     * Administrators and resellers need the "Ability to use remote API" permission.
+     * Other users need the "Ability to use REST API" permission in the subscription of the domain.
+     * Without a domain, the subscription is chosen as in hasPermission().
+     * Does not check access to the domain itself; check it separately.
+     *
+     * @param pm_Domain|null $domain Domain the request works with
+     * @return bool
+     *
+     * @since 18.0.83
+     */
+    public function hasRestApiAccess(?pm_Domain $domain = null): bool { }
+
+    /**
      * Check if client can access to plan with provided identity
      *
      * @param int $planId
